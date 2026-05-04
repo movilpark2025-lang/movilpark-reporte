@@ -1,0 +1,26 @@
+{
+  "name": "Reporte Cierre - Movil Park",
+  "short_name": "MovilPark",
+  "description": "Panel de control operativo Simpliroute - Movil Park",
+  "start_url": "./reporte_simpliroute.html",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#0b1a6e",
+  "orientation": "any",
+  "lang": "es",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
